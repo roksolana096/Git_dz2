@@ -1,6 +1,7 @@
-body{
+body {
     background-color: rgb(240, 239, 235);
 }
+
 .header {
     position: relative;
     width: 100%;
@@ -23,22 +24,21 @@ body{
     width: 100%;
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
-    .nav-pills .nav-link.active {
-    background-color: #dc3545 !important;
+
+.nav-pills .nav-link.active {
+    background-color: red !important;
     color: white !important;
 }
+
 .nav-pills .nav-link {
     color: black;
 }
 
-.nav-pills .nav-link.active {
-    background-color: red;
-    color: white;
-} 
-.navbar-brand{
+.navbar-brand {
     font-family: Georgia, 'Times New Roman', Times, serif;
     color: rgb(141, 41, 41);
 }
+
 .carousel {
     width: 100%;
     margin: 0;
@@ -50,22 +50,59 @@ body{
     object-fit: cover;
 }
 
+/* футер */
+
 .footer {
     background-color: #171717;
     color: rgb(135, 34, 34);
-    text-align: left;
-    padding: 35px 20px;
+    padding: 35px 40px;
     margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-.footer h5 {
+.footer-left h4 {
     color: #812020;
     letter-spacing: 3px;
-    margin-bottom: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
-.footer p {
+.footer-left p {
     color: #cccccc;
     font-size: 14px;
 }
 
+.footer-right {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 40px;
+    text-align: center;
+}
+
+.footer-item {
+    width: 140px;
+}
+
+.footer-item h5 {
+    color: #b5a18a;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.footer-item img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    margin: 5px;
+}
+
+.footer-item p {
+    color: #aaa;
+    font-size: 12px;
+}
+
+.footer-item img:hover {
+    opacity: 0.7;
+}
