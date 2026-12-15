@@ -49,3 +49,23 @@ body{
     height: 400px;
     object-fit: cover;
 }
+
+.footer {
+    background-color: #171717;
+    color: rgb(135, 34, 34);
+    text-align: left;
+    padding: 35px 20px;
+    margin-top: 40px;
+}
+
+.footer h5 {
+    color: #812020;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    color: #cccccc;
+    font-size: 14px;
+}
+
